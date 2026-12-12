@@ -37,7 +37,7 @@ Upload the `dist/` folder, or connect the repo and set the same environment vari
 
 ## Deploying updates (Vercel — main site)
 
-Live site: https://ultimate-maintenance.vercel.app (admin: `/admin`). The Vercel project `ultimate-maintenance` already has the Supabase environment variables. To publish changes:
+Live site: https://ultimate-maintenance.vercel.app (admin: `/admin`). The Vercel project `ultimate-maintenance` is connected to this GitHub repo and already has the Supabase environment variables. **Every push to `main` deploys automatically**; other branches get a preview URL. To deploy by hand instead:
 
 ```powershell
 npx vercel deploy --prod
