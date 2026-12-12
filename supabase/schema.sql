@@ -83,8 +83,8 @@ create policy "admins delete media" on storage.objects for delete to authenticat
 -- Starter work items (only if the table is empty). Replace them from the admin panel.
 insert into public.works (title, category, location, description, image_url, featured, sample)
 select * from (values
- ('Corporate office nightly clean','Office','Boise, ID','Desks, glass, breakrooms and restrooms cleaned and restocked every night.','/images/hero-cart.jpg', true, true),
- ('Floor care & burnishing','Office','Meridian, ID','High-traffic hallway floors scrubbed and burnished to a shine.','/images/janitor-floor.jpg', false, true),
- ('Restroom sanitation & restock','Medical','Nampa, ID','Disinfecting high-touch surfaces and restocking supplies.','/images/restroom.jpg', false, true)
+ ('Corporate office nightly clean','Office','Boise, ID','Desks, glass, breakrooms and restrooms cleaned and restocked every night.','https://images.unsplash.com/photo-1627905646269-7f034dcc5738?auto=format&fit=crop&w=1600&q=80', true, true),
+ ('Floor care & burnishing','Office','Meridian, ID','High-traffic hallway floors scrubbed and burnished to a shine.','https://images.unsplash.com/photo-1718152421680-d1580e843cc9?auto=format&fit=crop&w=1600&q=80', false, true),
+ ('Restroom sanitation & restock','Medical','Nampa, ID','Disinfecting high-touch surfaces and restocking supplies.','https://images.unsplash.com/photo-1711361234578-1845b58b20c0?auto=format&fit=crop&w=1600&q=80', false, true)
 ) as v(title, category, location, description, image_url, featured, sample)
 where not exists (select 1 from public.works);
