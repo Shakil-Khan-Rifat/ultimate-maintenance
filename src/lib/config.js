@@ -16,13 +16,13 @@ export const AREAS = [
 ];
 
 export const PROPERTY_TYPES = [
-  'Office building', 'Medical facility', 'School / Education', 'Warehouse / Industrial',
+  'Office building', 'Government facility', 'Medical facility', 'School / Education', 'Warehouse / Industrial',
   'Restaurant', 'Retail shop', 'Bank / Financial', 'Post-construction', 'Home / Residential', 'Other',
 ];
 export const SIZES = ['Under 2,000 sq ft', '2,000 – 5,000 sq ft', '5,000 – 15,000 sq ft', '15,000+ sq ft', 'Not sure'];
 export const FREQUENCIES = ['Daily', 'Several times a week', 'Weekly', 'Bi-weekly', 'Monthly', 'One-time / Deep clean'];
 export const TIMELINES = ['As soon as possible', 'Within a month', 'In 1–3 months', 'Just researching'];
-export const WORK_CATEGORIES = ['Office', 'Medical', 'School', 'Warehouse', 'Restaurant', 'Retail', 'Bank', 'Post-construction', 'Residential'];
+export const WORK_CATEGORIES = ['Office', 'Government', 'Medical', 'School', 'Warehouse', 'Restaurant', 'Retail', 'Bank', 'Post-construction', 'Residential'];
 
 /** Prefixes site-relative paths (e.g. /images/x.jpg) with the deploy base, so the site works in a sub-folder like GitHub Pages. */
 export const BASE = import.meta.env.BASE_URL;

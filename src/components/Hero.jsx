@@ -22,7 +22,7 @@ export default function Hero({ ready }) {
       <div className="container">
         <motion.div style={{ y: textY, opacity: fade }}>
           <motion.span className="eyebrow dark" initial={{ opacity: 0, y: 20 }} animate={ready ? { opacity: 1, y: 0 } : {}} transition={{ delay: d, duration: 0.6 }}>
-            <Sparkles size={14} /> Commercial &amp; Janitorial Cleaning · Boise, ID
+            <Sparkles size={14} /> Commercial, Government &amp; Janitorial Cleaning · Boise, ID
           </motion.span>
           <motion.h1 initial="hidden" animate={show} variants={{ show: { transition: { staggerChildren: 0.07, delayChildren: d + 0.1 } } }} aria-label="Spotless spaces. Healthier workplaces. Every single visit.">
             {LINES.map((line, li) => (
@@ -34,7 +34,7 @@ export default function Hero({ ready }) {
             ))}
           </motion.h1>
           <motion.p className="hero-lead" initial={{ opacity: 0, y: 24 }} animate={ready ? { opacity: 1, y: 0 } : {}} transition={{ delay: d + 0.7, duration: 0.8, ease }}>
-            Ultimate Maintenance &amp; Cleaning keeps offices, medical facilities, schools, warehouses, restaurants, shops and banks
+            Ultimate Maintenance &amp; Cleaning keeps offices, government facilities, medical facilities, schools, warehouses, restaurants, shops and banks
             pristine — on your schedule, with eco-friendly products and a crew you can trust.
           </motion.p>
           <motion.div className="hero-actions" initial={{ opacity: 0, y: 24 }} animate={ready ? { opacity: 1, y: 0 } : {}} transition={{ delay: d + 0.85, duration: 0.8, ease }}>
@@ -55,7 +55,7 @@ export default function Hero({ ready }) {
           <motion.div className="float-card fc-1" initial={{ opacity: 0, x: -40 }} animate={ready ? { opacity: 1, x: 0 } : {}} transition={{ delay: d + 0.9, duration: 0.8, ease }}>
             <motion.div style={{ display: 'flex', gap: 12, alignItems: 'center' }} animate={{ y: [0, -8, 0] }} transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}>
               <span className="ico"><Building2 size={22} /></span>
-              <div><strong>Commercial Experts</strong><small>Offices · Medical · Schools</small></div>
+              <div><strong>Commercial Experts</strong><small>Offices · Government · Medical</small></div>
             </motion.div>
           </motion.div>
           <motion.div className="float-card fc-2" initial={{ opacity: 0, x: 40 }} animate={ready ? { opacity: 1, x: 0 } : {}} transition={{ delay: d + 1.05, duration: 0.8, ease }}>

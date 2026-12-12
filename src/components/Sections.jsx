@@ -2,14 +2,14 @@ import { useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence, useScroll, useTransform } from 'framer-motion';
 import {
   Sun, Building2, Wind, MonitorCog, UtensilsCrossed, Gem, CheckCircle2, ArrowRight, Stethoscope, GraduationCap,
-  Warehouse, Store, Landmark, HardHat, Home, Sparkles, ClipboardList, CalendarCheck, ShieldCheck, Leaf, SlidersHorizontal,
+  Warehouse, Store, Landmark, Vault, HardHat, Home, Sparkles, ClipboardList, CalendarCheck, ShieldCheck, Leaf, SlidersHorizontal,
   Users, MapPin, Plus, Minus, Phone, Mail, Globe, Lock, MessageSquareText,
 } from 'lucide-react';
 import { BUSINESS, AREAS, BASE, asset } from '../lib/config';
 import { Reveal, SectionHeading, SpotCard, CountUp, stagger, fadeUp, Magnetic, ease } from './motion';
 
 /* ---------------- Marquee ---------------- */
-const MARQ = ['Office Buildings', 'Medical Facilities', 'Schools', 'Warehouses', 'Restaurants', 'Retail Shops', 'Banks', 'Post-Construction', 'Boise', 'Meridian', 'Nampa', 'Eagle', 'Salt Lake City', 'Colorado'];
+const MARQ = ['Office Buildings', 'Government Facilities', 'Medical Facilities', 'Schools', 'Warehouses', 'Restaurants', 'Retail Shops', 'Banks', 'Post-Construction', 'Boise', 'Meridian', 'Nampa', 'Eagle', 'Salt Lake City', 'Colorado'];
 export function Marquee() {
   return (
     <div className="marquee" aria-hidden>
@@ -40,7 +40,7 @@ export function Stats() {
 /* ---------------- Services ---------------- */
 const SERVICES = [
   [Sun, 'Daytime Cleaning', 'Discreet crews keep lobbies, restrooms and common areas fresh during business hours without disrupting your team.'],
-  [Building2, 'Commercial Cleaning', 'Recurring janitorial programs for offices and facilities of every size — nightly, weekly or custom.'],
+  [Building2, 'Commercial & Government Cleaning', 'Recurring janitorial programs for offices, public buildings and facilities of every size, including government contracts. Nightly, weekly or custom.'],
   [Wind, 'Dusting & Window Washing', 'High and low dusting, vents, blinds, glass partitions and streak-free interior windows.'],
   [MonitorCog, 'Office System Cleaning', 'Careful cleaning of desks, keyboards, phones, monitors and shared tech — the germ hot-spots.'],
   [UtensilsCrossed, 'Kitchen & Restroom Care', 'Disinfecting, descaling and full restocking of soap, paper and supplies so you never run out.'],
@@ -74,12 +74,13 @@ export function Services() {
 const hd = (id) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=1400&q=80`;
 const INDUSTRIES = [
   { icon: Building2, name: 'Office Buildings', img: hd('1556761175-4b46a572b786'), text: 'A clean office is a productive office. We handle workstations, conference rooms, breakrooms and restrooms so your team walks into a fresh space every morning.', points: ['Desk, phone & keyboard sanitizing', 'Breakroom & kitchen cleaning', 'Trash, recycling & restocking'] },
+  { icon: Landmark, name: 'Government', img: hd('1783733628473-ed17ce3c56b8'), text: 'We take on government cleaning contracts for public buildings and agency offices, with reliable crews, consistent quality and the documentation public facilities expect.', points: ['Public lobbies, offices & restrooms', 'Scheduled, contract-based service', 'Dependable, accountable crews'] },
   { icon: Stethoscope, name: 'Medical Facilities', img: hd('1777269749032-d8d458ae594d'), text: 'Clinics, dental and medical offices demand meticulous attention. We follow strict disinfection routines on high-touch surfaces and patient areas.', points: ['High-touch disinfection protocols', 'Waiting room & exam room care', 'Restroom sanitation & restock'] },
   { icon: GraduationCap, name: 'Schools', img: hd('1580582932707-520aed937b7b'), text: 'Healthy classrooms help students and staff thrive. We clean desks, halls, gyms and cafeterias with products that are safe for kids.', points: ['Classroom desk & surface cleaning', 'Hallway & gym floor care', 'Cafeteria and restroom cleaning'] },
   { icon: Warehouse, name: 'Warehouses', img: hd('1644079446600-219068676743'), text: 'Big spaces, heavy traffic. We keep industrial floors, offices and employee areas safe, tidy and compliant.', points: ['Floor scrubbing & sweeping', 'Breakroom & locker rooms', 'Office & dock area cleaning'] },
   { icon: UtensilsCrossed, name: 'Restaurants', img: hd('1517248135467-4c7edcad34c4'), text: 'Make a great first impression front-of-house and keep back-of-house spotless with after-hours detail cleaning.', points: ['Dining room & glass detailing', 'Kitchen degreasing support', 'Restroom deep cleaning'] },
   { icon: Store, name: 'Retail Shops', img: hd('1771033834141-023d630b3965'), text: 'Shoppers notice clean. We polish displays, floors, entrances and fitting rooms so your products shine.', points: ['Entrance & window glass', 'Floor care for high traffic', 'Fitting rooms & restrooms'] },
-  { icon: Landmark, name: 'Banks', img: hd('1768270181430-3e3672a32283'), text: 'Professional, dependable cleaning for financial branches — with discreet crews who respect secure areas.', points: ['Lobby & teller line detailing', 'Glass & counter sanitizing', 'Scheduled after-hours service'] },
+  { icon: Vault, name: 'Banks', img: hd('1768270181430-3e3672a32283'), text: 'Professional, dependable cleaning for financial branches — with discreet crews who respect secure areas.', points: ['Lobby & teller line detailing', 'Glass & counter sanitizing', 'Scheduled after-hours service'] },
   { icon: HardHat, name: 'Post-Construction', img: hd('1718816281270-ed6ef8357859'), text: 'Turn a job site into a move-in-ready space. We remove dust and debris from every surface, top to bottom.', points: ['Fine dust removal on all surfaces', 'Window, fixture & floor detail', 'Final walkthrough ready'] },
   { icon: Home, name: 'Homes', img: hd('1758273238415-01ec03d9ef27'), text: 'We make your home sparkle and shine, ensuring a pristine and comfortable living space — every time.', points: ['Recurring home cleaning', 'Deep & move-in/out cleans', 'Kitchens, baths & floors'] },
 ];
@@ -91,7 +92,7 @@ export function Industries() {
   return (
     <section className="section industries" id="industries">
       <div className="container">
-        <SectionHeading light eyebrow="Spaces We Clean" title="Tailored cleaning for" accent="every kind of facility." text="Office buildings, medical facilities, schools, warehouses, restaurants, shops, banks, post-construction and more." />
+        <SectionHeading light eyebrow="Spaces We Clean" title="Tailored cleaning for" accent="every kind of facility." text="Office buildings, government facilities, medical facilities, schools, warehouses, restaurants, shops, banks, post-construction and more." />
         <div className="ind-wrap">
           <div className="ind-tabs" role="tablist">
             {INDUSTRIES.map((it, i) => (
@@ -228,7 +229,8 @@ export function Areas() {
 
 /* ---------------- FAQ ---------------- */
 const FAQS = [
-  ['What types of facilities do you clean?', 'Office buildings, medical facilities, schools, warehouses, restaurants, retail shops, banks, post-construction sites and homes. If you have a space that needs cleaning, ask us.'],
+  ['What types of facilities do you clean?', 'Office buildings, government facilities, medical facilities, schools, warehouses, restaurants, retail shops, banks, post-construction sites and homes. If you have a space that needs cleaning, ask us.'],
+  ['Do you take government contracts?', 'Yes. We clean government and public-sector facilities, and we welcome government cleaning contracts. Contact us to discuss the scope, schedule and requirements of your contract.'],
   ['Which areas do you serve?', 'Boise, Meridian, Nampa, Kuna, Eagle, Caldwell and communities across Idaho, plus Salt Lake City, Utah and locations in Colorado.'],
   ['Can you clean during business hours or after hours?', 'Yes. We offer daytime cleaning, evening and overnight service, and weekend visits — whatever keeps your business running smoothly.'],
   ['How is pricing determined?', 'Pricing depends on square footage, the services you need and how often. We provide a free walkthrough and a clear, custom quote with no surprises.'],
@@ -297,11 +299,11 @@ export function Footer() {
       <div className="container footer-grid">
         <div className="footer-brand">
           <img src={asset('/images/logo-light.png')} alt={BUSINESS.name} />
-          <p>Professional commercial, janitorial and residential cleaning across Idaho, Salt Lake City and Colorado.</p>
+          <p>Professional commercial, government, janitorial and residential cleaning across Idaho, Salt Lake City and Colorado.</p>
         </div>
         <div>
           <h4>Services</h4>
-          <ul>{['Daytime cleaning', 'Commercial cleaning', 'Dusting & windows', 'Office system cleaning', 'Kitchen & restroom', 'Specialty services'].map((s) => <li key={s}><a href="#services">{s}</a></li>)}</ul>
+          <ul>{['Daytime cleaning', 'Commercial cleaning', 'Government contracts', 'Dusting & windows', 'Office system cleaning', 'Kitchen & restroom', 'Specialty services'].map((s) => <li key={s}><a href="#services">{s}</a></li>)}</ul>
         </div>
         <div>
           <h4>Company</h4>
