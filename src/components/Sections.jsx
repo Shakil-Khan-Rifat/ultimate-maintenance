@@ -73,7 +73,7 @@ export function Services() {
 // High-resolution photos from Unsplash (free for commercial use under the Unsplash License).
 const hd = (id) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=1400&q=80`;
 const INDUSTRIES = [
-  { icon: Building2, name: 'Office Buildings', img: hd('1781637590564-01c65dbf2039'), text: 'A clean office is a productive office. We handle workstations, conference rooms, breakrooms and restrooms so your team walks into a fresh space every morning.', points: ['Desk, phone & keyboard sanitizing', 'Breakroom & kitchen cleaning', 'Trash, recycling & restocking'] },
+  { icon: Building2, name: 'Office Buildings', img: hd('1556761175-4b46a572b786'), text: 'A clean office is a productive office. We handle workstations, conference rooms, breakrooms and restrooms so your team walks into a fresh space every morning.', points: ['Desk, phone & keyboard sanitizing', 'Breakroom & kitchen cleaning', 'Trash, recycling & restocking'] },
   { icon: Stethoscope, name: 'Medical Facilities', img: hd('1777269749032-d8d458ae594d'), text: 'Clinics, dental and medical offices demand meticulous attention. We follow strict disinfection routines on high-touch surfaces and patient areas.', points: ['High-touch disinfection protocols', 'Waiting room & exam room care', 'Restroom sanitation & restock'] },
   { icon: GraduationCap, name: 'Schools', img: hd('1580582932707-520aed937b7b'), text: 'Healthy classrooms help students and staff thrive. We clean desks, halls, gyms and cafeterias with products that are safe for kids.', points: ['Classroom desk & surface cleaning', 'Hallway & gym floor care', 'Cafeteria and restroom cleaning'] },
   { icon: Warehouse, name: 'Warehouses', img: hd('1644079446600-219068676743'), text: 'Big spaces, heavy traffic. We keep industrial floors, offices and employee areas safe, tidy and compliant.', points: ['Floor scrubbing & sweeping', 'Breakroom & locker rooms', 'Office & dock area cleaning'] },
@@ -176,9 +176,9 @@ export function WhyUs() {
     <section className="section why" id="why" ref={ref}>
       <div className="container why-grid">
         <div className="why-collage">
-          <motion.div className="ph ph-a" style={{ y: yA }}><img src={asset('/images/janitor-floor.jpg')} alt="Technician burnishing an office hallway floor" /></motion.div>
-          <motion.div className="ph ph-b" style={{ y: yB }}><img src={asset('/images/team-duo.jpg')} alt="Ultimate Maintenance cleaning team" /></motion.div>
-          <motion.div className="ph ph-c" style={{ y: yC }}><img src={asset('/images/wipe-table.jpg')} alt="Wiping down a table" /></motion.div>
+          <motion.div className="ph ph-a" style={{ y: yA }}><img src={hd('1687840936382-7333b7d26fca')} alt="Cleaner sanitizing a table with spray and gloves" /></motion.div>
+          <motion.div className="ph ph-b" style={{ y: yB }}><img src={hd('1580842402762-6f5868c17412')} alt="Janitorial cart being pushed down a hallway" /></motion.div>
+          <motion.div className="ph ph-c" style={{ y: yC }}><img src={hd('1713110824336-f78c320dcf8e')} alt="Dusting with a feather duster" /></motion.div>
           <Reveal className="why-badge" x={-30} y={0} delay={0.3}>
             <Sparkles size={30} color="var(--sky-300)" />
             <div><strong>Spotless</strong><div style={{ fontSize: 13, color: '#b8c7de' }}>results, every visit</div></div>

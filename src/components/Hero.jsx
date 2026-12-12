@@ -1,7 +1,7 @@
 import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { ArrowRight, Phone, ShieldCheck, Leaf, CalendarClock, Sparkles, Building2, Star } from 'lucide-react';
-import { BUSINESS, asset } from '../lib/config';
+import { BUSINESS } from '../lib/config';
 import { Bubbles, Magnetic, ease } from './motion';
 
 const LINES = [['Spotless', 'spaces.'], ['Healthier', 'workplaces.'], ['Every', 'single', 'visit.']];
@@ -50,7 +50,7 @@ export default function Hero({ ready }) {
 
         <motion.div className="hero-visual" initial={{ opacity: 0, scale: 0.92, y: 40 }} animate={ready ? { opacity: 1, scale: 1, y: 0 } : {}} transition={{ delay: d + 0.2, duration: 1.1, ease }}>
           <motion.div className="hero-ring" animate={{ rotate: [0, 1.5, 0, -1.5, 0] }} transition={{ duration: 12, repeat: Infinity }} />
-          <div className="hero-photo"><motion.img src={asset('/images/hero-cart.jpg')} alt="Ultimate Maintenance cleaning technician with a janitorial cart in a modern office" style={{ y: imgY }} /></div>
+          <div className="hero-photo"><motion.img src="https://images.unsplash.com/photo-1781637590564-01c65dbf2039?auto=format&fit=crop&w=1400&q=80" alt="Commercial cleaning technician vacuuming a modern office" style={{ y: imgY }} /></div>
 
           <motion.div className="float-card fc-1" initial={{ opacity: 0, x: -40 }} animate={ready ? { opacity: 1, x: 0 } : {}} transition={{ delay: d + 0.9, duration: 0.8, ease }}>
             <motion.div style={{ display: 'flex', gap: 12, alignItems: 'center' }} animate={{ y: [0, -8, 0] }} transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}>
