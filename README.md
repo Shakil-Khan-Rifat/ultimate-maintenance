@@ -35,7 +35,15 @@ npm run build
 
 Upload the `dist/` folder, or connect the repo and set the same environment variables in the host. Set the host's SPA fallback so `/admin` serves `index.html`. On Netlify that's a `_redirects` file with `/* /index.html 200`, which is already in `public/`. On Vercel, `vercel.json` is included.
 
-## Deploying updates (GitHub Pages)
+## Deploying updates (Vercel — main site)
+
+Live site: https://ultimate-maintenance.vercel.app (admin: `/admin`). The Vercel project `ultimate-maintenance` already has the Supabase environment variables. To publish changes:
+
+```powershell
+npx vercel deploy --prod
+```
+
+## Deploying updates (GitHub Pages — backup copy)
 
 Live site: https://shakil-khan-rifat.github.io/ultimate-maintenance/ (admin: `/ultimate-maintenance/admin`).
 
