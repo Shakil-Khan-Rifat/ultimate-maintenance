@@ -1,9 +1,9 @@
 export const BUSINESS = {
   name: 'Ultimate Maintenance & Cleaning',
   short: 'Ultimate Maintenance',
-  phone: '(208) 948-9263',
-  phoneHref: 'tel:+12089489263',
-  smsHref: 'sms:+12089489263',
+  phone: '(208) 984-9263',
+  phoneHref: 'tel:+12089849263',
+  smsHref: 'sms:+12089849263',
   email: 'ultimatemcs208@gmail.com',
   website: 'ultimatemaintenanceandcleaning.com',
   hours: 'Mon–Sat · 7am–8pm · After-hours cleaning available',
